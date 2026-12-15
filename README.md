@@ -31,14 +31,6 @@ Data model and measures
 
 Helper columns: Senior Label, Churn Flag, Tenure Group, Charge Band.
 
-Key DAX measures:
-
-DAX
-Total Customers = COUNTROWS ( 'cleaned_telco_churn' )
-Churned Customers = CALCULATE ( COUNTROWS ( 'cleaned_telco_churn' ), 'cleaned_telco_churn'[Churn] = "Yes" )
-Churn Rate % = DIVIDE ( [Churned Customers], [Total Customers] )
-Monthly Revenue at Risk = CALCULATE ( SUM ( 'cleaned_telco_churn'[MonthlyCharges] ), 'cleaned_telco_churn'[Churn] = "Yes" )
-
 An unpivoted Services table (customer ID, churn, service, status) powers the add-on services chart, related to the main table by customerID.
 
 How to use
@@ -46,11 +38,6 @@ Install Power BI Desktop.
 Open Telco_Customer_Churn_Dashboard.pbix.
 If prompted, point the data source to cleaned_telco_churn.csv (Home → Transform data → Data source settings).
 Use the slicers to filter, and click a chart element to cross-filter the others.
-Repository contents
-
-├── Telco_Customer_Churn_Dashboard.pbix
-├── cleaned_telco_churn.csv
-└── README.md
 
 Tools
 

@@ -2,8 +2,6 @@ Telco Customer Churn Dashboard
 
 An interactive Power BI dashboard that explores why customers leave a telecom company and which customers are most at risk.
 
-Author: Prudence Nyangweso
-
 Dashboard preview
 
 Overview
@@ -11,7 +9,7 @@ Overview
 The dashboard analyses 7,043 customers to show who churns, how much revenue is at risk, and which factors drive churn. Overall, 1,869 customers (26.5%) churned.
 
 Dataset
-File: cleaned_telco_churn_1.csv
+File: cleaned_telco_churn.csv
 Rows: 7,043 customers, 21 columns
 Includes: demographics (gender, senior citizen, partner, dependents), account details (tenure, contract, payment method, paperless billing), services (phone, internet, security, support, streaming), monthly and total charges, and the churn flag.
 Dashboard pages
@@ -46,14 +44,16 @@ An unpivoted Services table (customer ID, churn, service, status) powers the add
 How to use
 Install Power BI Desktop.
 Open Telco_Customer_Churn_Dashboard.pbix.
-If prompted, point the data source to cleaned_telco_churn_1.csv (Home → Transform data → Data source settings).
+If prompted, point the data source to cleaned_telco_churn.csv (Home → Transform data → Data source settings).
 Use the slicers to filter, and click a chart element to cross-filter the others.
 Repository contents
+
 ├── Telco_Customer_Churn_Dashboard.pbix
-├── cleaned_telco_churn_1.csv
-├── images/
-│   └── overview.png
+├── cleaned_telco_churn.csv
 └── README.md
+
 Tools
 
 Power BI Desktop, DAX, Power Query.
+
+Author: Prudence Nyangweso
